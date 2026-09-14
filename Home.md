@@ -1,5 +1,5 @@
-DST - NPC Additions
-Additional NPC mobs using the vanilla Villager Entity model. Mobs are setup to fight one another, and players where it makes sense (hostile mobs). Currently includes the following "Factions", and will attempt to band together if they come within range of each other.
+# DST - NPC Additions
+## Additional NPC mobs using the vanilla Villager Entity model. Mobs are setup to fight one another, and players where it makes sense (hostile mobs). Currently includes the following "Factions", and will attempt to band together if they come within range of each other.
 
 Available Factions
 Bandits
